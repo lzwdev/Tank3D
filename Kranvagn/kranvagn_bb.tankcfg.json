@@ -1,0 +1,426 @@
+{
+  "format": "tank-config-editor",
+  "version": 1,
+  "sourceFile": "kranvagn_bb.glb",
+  "unitScaleMetersPerGlbUnit": 1,
+  "rootMatrix": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    -0.0010000000474969049,
+    0.000005006790160688723,
+    1
+  ],
+  "frontDirectionSign": 1,
+  "dimensionsMeters": {
+    "length": 7.4,
+    "width": 2.5834,
+    "height": 3.2108
+  },
+  "roles": {
+    "turret": [
+      {
+        "name": "Turm",
+        "sourcePath": "0/0/0/0",
+        "roleLabel": "Turm"
+      },
+      {
+        "name": "Turm",
+        "sourcePath": "0/0/0/0/0/0",
+        "roleLabel": "Turm"
+      },
+      {
+        "name": "Object_3",
+        "sourcePath": "0/0/0/1",
+        "roleLabel": "Turm"
+      },
+      {
+        "name": "Object_5",
+        "sourcePath": "0/0/0/3",
+        "roleLabel": "Turm"
+      }
+    ],
+    "gun": [
+      {
+        "name": "Kanone",
+        "sourcePath": "0/0/0/0/0",
+        "roleLabel": "Kanone"
+      }
+    ],
+    "hull": [
+      {
+        "name": "Object_2",
+        "sourcePath": "0/0/0/0",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_6",
+        "sourcePath": "0/0/0/4",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_4",
+        "sourcePath": "0/0/0/2",
+        "roleLabel": "Wanne / Rest"
+      }
+    ],
+    "detail": []
+  },
+  "parts": [
+    {
+      "path": "0",
+      "sourcePath": "0",
+      "name": "Sketchfab_Scene",
+      "originalName": "Sketchfab_Scene",
+      "displayName": "Sketchfab_Scene",
+      "type": "Group",
+      "role": null,
+      "roleLabel": null,
+      "visible": true,
+      "matrixRoot": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "path": "0/0",
+      "sourcePath": "0/0",
+      "name": "Sketchfab_model",
+      "originalName": "Sketchfab_model",
+      "displayName": "Sketchfab_model",
+      "type": "Object3D",
+      "role": null,
+      "roleLabel": null,
+      "visible": true,
+      "matrixRoot": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2.220446049250313e-16,
+        -1,
+        0,
+        0,
+        1,
+        2.220446049250313e-16,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "path": "0/0/0",
+      "sourcePath": "0/0/0",
+      "name": "Kranvagn_BBobjcleanermaterialmergergles",
+      "originalName": "Kranvagn_BBobjcleanermaterialmergergles",
+      "displayName": "Kranvagn_BBobjcleanermaterialmergergles",
+      "type": "Object3D",
+      "role": null,
+      "roleLabel": null,
+      "visible": true,
+      "matrixRoot": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2.220446049250313e-16,
+        -1,
+        0,
+        0,
+        1,
+        2.220446049250313e-16,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "path": "0/0/0/0",
+      "sourcePath": null,
+      "name": "turretPivot",
+      "originalName": "turretPivot",
+      "displayName": "Turm",
+      "type": "Group",
+      "role": "turret",
+      "roleLabel": "Turm",
+      "visible": true,
+      "matrixRoot": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2.220446049250313e-16,
+        -1,
+        0,
+        0,
+        1,
+        2.220446049250313e-16,
+        0,
+        -0.00019997358322143555,
+        2.6972200274467473,
+        0.19598007202148482,
+        1
+      ]
+    },
+    {
+      "path": "0/0/0/0/0",
+      "sourcePath": null,
+      "name": "gunPivot",
+      "originalName": "gunPivot",
+      "displayName": "Kanone",
+      "type": "Group",
+      "role": "gun",
+      "roleLabel": "Kanone",
+      "visible": true,
+      "matrixRoot": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2.220446049250313e-16,
+        -1,
+        0,
+        0,
+        1,
+        2.220446049250313e-16,
+        0,
+        -0.00019997358322143555,
+        2.6972200274467473,
+        0.19598007202148482,
+        1
+      ]
+    },
+    {
+      "path": "0/0/0/0/0/0",
+      "sourcePath": null,
+      "name": "turretPivot",
+      "originalName": "turretPivot",
+      "displayName": "Turm",
+      "type": "Group",
+      "role": "turret",
+      "roleLabel": "Turm",
+      "visible": true,
+      "matrixRoot": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2.220446049250313e-16,
+        -1,
+        0,
+        0,
+        1,
+        2.220446049250313e-16,
+        0,
+        -0.00019997358322143555,
+        2.6972200274467473,
+        0.19598007202148482,
+        1
+      ]
+    },
+    {
+      "path": "0/0/0/0/0/0/0",
+      "sourcePath": "0/0/0/1",
+      "name": "Object_3",
+      "originalName": "Object_3",
+      "displayName": "Object_3",
+      "type": "Mesh",
+      "role": "turret",
+      "roleLabel": "Turm",
+      "visible": true,
+      "matrixRoot": [
+        0.8219601007119187,
+        0,
+        0,
+        0,
+        0,
+        1.8251180582671694e-16,
+        -0.8219601007119187,
+        0,
+        0,
+        0.8219601007119187,
+        1.8251180582671694e-16,
+        0,
+        0,
+        0.34791756019894693,
+        -8.914084159705737e-7,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 7.0778,
+        "width": 1.9942,
+        "height": 1.8912
+      }
+    },
+    {
+      "path": "0/0/0/0/0/0/1",
+      "sourcePath": "0/0/0/3",
+      "name": "Object_5",
+      "originalName": "Object_5",
+      "displayName": "Object_5",
+      "type": "Mesh",
+      "role": "turret",
+      "roleLabel": "Turm",
+      "visible": true,
+      "matrixRoot": [
+        0.8219601007119187,
+        0,
+        0,
+        0,
+        0,
+        1.8251180582671694e-16,
+        -0.8219601007119187,
+        0,
+        0,
+        0.8219601007119187,
+        1.8251180582671694e-16,
+        0,
+        0,
+        0.34791756019894693,
+        -8.914084159705737e-7,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.9296,
+        "width": 1.977,
+        "height": 0.9689
+      }
+    },
+    {
+      "path": "0/0/0/1",
+      "sourcePath": "0/0/0/0",
+      "name": "Object_2",
+      "originalName": "Object_2",
+      "displayName": "Object_2",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        0.8219601007119187,
+        0,
+        0,
+        0,
+        0,
+        1.8251180582671694e-16,
+        -0.8219601007119187,
+        0,
+        0,
+        0.8219601007119187,
+        1.8251180582671694e-16,
+        0,
+        0,
+        0.34791756019894726,
+        -8.914084159655762e-7,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 5.4933,
+        "width": 2.5427,
+        "height": 0.9129
+      }
+    },
+    {
+      "path": "0/0/0/2",
+      "sourcePath": "0/0/0/4",
+      "name": "Object_6",
+      "originalName": "Object_6",
+      "displayName": "Object_6",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        0.8219601007119187,
+        0,
+        0,
+        0,
+        0,
+        1.8251180582671694e-16,
+        -0.8219601007119187,
+        0,
+        0,
+        0.8219601007119187,
+        1.8251180582671694e-16,
+        0,
+        0,
+        0.34791756019894726,
+        -8.914084159655762e-7,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 5.5328,
+        "width": 2.5759,
+        "height": 0.9928
+      }
+    },
+    {
+      "path": "0/0/0/3",
+      "sourcePath": "0/0/0/2",
+      "name": "Object_4",
+      "originalName": "Object_4",
+      "displayName": "Object_4",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        0.8219601007119187,
+        0,
+        0,
+        0,
+        0,
+        1.8251180582671694e-16,
+        -0.8219601007119187,
+        0,
+        0,
+        0.8219601007119187,
+        1.8251180582671694e-16,
+        0,
+        0,
+        0.34791756019894726,
+        -8.914084159655762e-7,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 5.7247,
+        "width": 2.5834,
+        "height": 0.9867
+      }
+    }
+  ],
+  "notes": "Mesh-Namen, ursprüngliche Namen, Rollen, Abmessungen in Metern, Sichtbarkeit und root-relative Matrizen. Turm- und Kanonengruppen verwenden turretPivot und gunPivot."
+}

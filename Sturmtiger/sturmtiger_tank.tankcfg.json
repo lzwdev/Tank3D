@@ -1,0 +1,2190 @@
+{
+  "format": "tank-config-editor",
+  "version": 1,
+  "sourceFile": "sturmtiger_tank.glb",
+  "unitScaleMetersPerGlbUnit": 1,
+  "rootMatrix": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    2.0056991577148438,
+    -38.49436602484193,
+    -0.10170936584473345,
+    1
+  ],
+  "frontDirectionSign": 1,
+  "dimensionsMeters": {
+    "length": 10.8395,
+    "width": 6.28,
+    "height": 7.3066
+  },
+  "roles": {
+    "turret": [],
+    "gun": [
+      {
+        "name": "Kanone",
+        "sourcePath": "0/0/0/50",
+        "roleLabel": "Kanone"
+      },
+      {
+        "name": "Object_14",
+        "sourcePath": "0/0/0/9",
+        "roleLabel": "Kanone"
+      },
+      {
+        "name": "Object_15",
+        "sourcePath": "0/0/0/10",
+        "roleLabel": "Kanone"
+      }
+    ],
+    "hull": [
+      {
+        "name": "Object_2",
+        "sourcePath": "0/0/0/0",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_3",
+        "sourcePath": "0/0/0/1",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_4",
+        "sourcePath": "0/0/0/2",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_5",
+        "sourcePath": "0/0/0/3",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_6",
+        "sourcePath": "0/0/0/4",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_7",
+        "sourcePath": "0/0/0/5",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_8",
+        "sourcePath": "0/0/0/6",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_9",
+        "sourcePath": "0/0/0/7",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_10",
+        "sourcePath": "0/0/0/8",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_16",
+        "sourcePath": "0/0/0/11",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_18",
+        "sourcePath": "0/0/0/12",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_19",
+        "sourcePath": "0/0/0/13",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_20",
+        "sourcePath": "0/0/0/14",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_21",
+        "sourcePath": "0/0/0/15",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_22",
+        "sourcePath": "0/0/0/16",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_23",
+        "sourcePath": "0/0/0/17",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_24",
+        "sourcePath": "0/0/0/18",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_25",
+        "sourcePath": "0/0/0/19",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_26",
+        "sourcePath": "0/0/0/20",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_27",
+        "sourcePath": "0/0/0/21",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_28",
+        "sourcePath": "0/0/0/22",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_29",
+        "sourcePath": "0/0/0/23",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_32",
+        "sourcePath": "0/0/0/24",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_33",
+        "sourcePath": "0/0/0/25",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_34",
+        "sourcePath": "0/0/0/26",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_35",
+        "sourcePath": "0/0/0/27",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_36",
+        "sourcePath": "0/0/0/28",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_37",
+        "sourcePath": "0/0/0/29",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_38",
+        "sourcePath": "0/0/0/30",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_39",
+        "sourcePath": "0/0/0/31",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_40",
+        "sourcePath": "0/0/0/32",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_41",
+        "sourcePath": "0/0/0/33",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_42",
+        "sourcePath": "0/0/0/34",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_43",
+        "sourcePath": "0/0/0/35",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_44",
+        "sourcePath": "0/0/0/36",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_45",
+        "sourcePath": "0/0/0/37",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_46",
+        "sourcePath": "0/0/0/38",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_47",
+        "sourcePath": "0/0/0/39",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_48",
+        "sourcePath": "0/0/0/40",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_49",
+        "sourcePath": "0/0/0/41",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_50",
+        "sourcePath": "0/0/0/42",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_51",
+        "sourcePath": "0/0/0/43",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_52",
+        "sourcePath": "0/0/0/44",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_53",
+        "sourcePath": "0/0/0/45",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_11",
+        "sourcePath": "0/0/0/46",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_12",
+        "sourcePath": "0/0/0/47",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_13",
+        "sourcePath": "0/0/0/48",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_17",
+        "sourcePath": "0/0/0/49",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_30",
+        "sourcePath": "0/0/0/50",
+        "roleLabel": "Wanne / Rest"
+      },
+      {
+        "name": "Object_31",
+        "sourcePath": "0/0/0/51",
+        "roleLabel": "Wanne / Rest"
+      }
+    ],
+    "detail": []
+  },
+  "parts": [
+    {
+      "path": "0",
+      "sourcePath": "0",
+      "name": "Sketchfab_Scene",
+      "originalName": "Sketchfab_Scene",
+      "displayName": "Sketchfab_Scene",
+      "type": "Group",
+      "role": null,
+      "roleLabel": null,
+      "visible": true,
+      "matrixRoot": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "path": "0/0",
+      "sourcePath": "0/0",
+      "name": "Sketchfab_model",
+      "originalName": "Sketchfab_model",
+      "displayName": "Sketchfab_model",
+      "type": "Object3D",
+      "role": null,
+      "roleLabel": null,
+      "visible": true,
+      "matrixRoot": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2.220446049250313e-16,
+        -1,
+        0,
+        0,
+        1,
+        2.220446049250313e-16,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "path": "0/0/0",
+      "sourcePath": "0/0/0",
+      "name": "Sturmtiger_tankobjcleanermaterialmergergles",
+      "originalName": "Sturmtiger_tankobjcleanermaterialmergergles",
+      "displayName": "Sturmtiger_tankobjcleanermaterialmergergles",
+      "type": "Object3D",
+      "role": null,
+      "roleLabel": null,
+      "visible": true,
+      "matrixRoot": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2.220446049250313e-16,
+        -1,
+        0,
+        0,
+        1,
+        2.220446049250313e-16,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "path": "0/0/0/0",
+      "sourcePath": "0/0/0/0",
+      "name": "Object_2",
+      "originalName": "Object_2",
+      "displayName": "Object_2",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 0.0272,
+        "width": 0.0314,
+        "height": 0.9168
+      }
+    },
+    {
+      "path": "0/0/0/1",
+      "sourcePath": "0/0/0/1",
+      "name": "Object_3",
+      "originalName": "Object_3",
+      "displayName": "Object_3",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 0.0272,
+        "width": 0.0314,
+        "height": 0.7787
+      }
+    },
+    {
+      "path": "0/0/0/2",
+      "sourcePath": "0/0/0/2",
+      "name": "Object_4",
+      "originalName": "Object_4",
+      "displayName": "Object_4",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 0.0184,
+        "width": 0.0212,
+        "height": 0.4721
+      }
+    },
+    {
+      "path": "0/0/0/3",
+      "sourcePath": "0/0/0/3",
+      "name": "Object_5",
+      "originalName": "Object_5",
+      "displayName": "Object_5",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 0.0132,
+        "width": 0.0152,
+        "height": 0.2914
+      }
+    },
+    {
+      "path": "0/0/0/4",
+      "sourcePath": "0/0/0/4",
+      "name": "Object_6",
+      "originalName": "Object_6",
+      "displayName": "Object_6",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 0.0105,
+        "width": 0.0121,
+        "height": 0.2914
+      }
+    },
+    {
+      "path": "0/0/0/5",
+      "sourcePath": "0/0/0/5",
+      "name": "Object_7",
+      "originalName": "Object_7",
+      "displayName": "Object_7",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 10.8395,
+        "width": 5.686,
+        "height": 5.1918
+      }
+    },
+    {
+      "path": "0/0/0/6",
+      "sourcePath": "0/0/0/6",
+      "name": "Object_8",
+      "originalName": "Object_8",
+      "displayName": "Object_8",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 0.9879,
+        "width": 1.0065,
+        "height": 0.1633
+      }
+    },
+    {
+      "path": "0/0/0/7",
+      "sourcePath": "0/0/0/7",
+      "name": "Object_9",
+      "originalName": "Object_9",
+      "displayName": "Object_9",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 0.3599,
+        "width": 1.1069,
+        "height": 0.9399
+      }
+    },
+    {
+      "path": "0/0/0/8",
+      "sourcePath": "0/0/0/8",
+      "name": "Object_10",
+      "originalName": "Object_10",
+      "displayName": "Object_10",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 2.97,
+        "width": 5.4419,
+        "height": 0.2543
+      }
+    },
+    {
+      "path": "0/0/0/9",
+      "sourcePath": "0/0/0/11",
+      "name": "Object_16",
+      "originalName": "Object_16",
+      "displayName": "Object_16",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 0.6474,
+        "width": 0.3588,
+        "height": 0.3688
+      }
+    },
+    {
+      "path": "0/0/0/10",
+      "sourcePath": "0/0/0/12",
+      "name": "Object_18",
+      "originalName": "Object_18",
+      "displayName": "Object_18",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.1322,
+        "width": 1.4846,
+        "height": 0.7062
+      }
+    },
+    {
+      "path": "0/0/0/11",
+      "sourcePath": "0/0/0/13",
+      "name": "Object_19",
+      "originalName": "Object_19",
+      "displayName": "Object_19",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 2.3959,
+        "width": 0.4173,
+        "height": 0.38
+      }
+    },
+    {
+      "path": "0/0/0/12",
+      "sourcePath": "0/0/0/14",
+      "name": "Object_20",
+      "originalName": "Object_20",
+      "displayName": "Object_20",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 2.1409,
+        "width": 0.4166,
+        "height": 0.4304
+      }
+    },
+    {
+      "path": "0/0/0/13",
+      "sourcePath": "0/0/0/15",
+      "name": "Object_21",
+      "originalName": "Object_21",
+      "displayName": "Object_21",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 2.1243,
+        "width": 0.4166,
+        "height": 0.4112
+      }
+    },
+    {
+      "path": "0/0/0/14",
+      "sourcePath": "0/0/0/16",
+      "name": "Object_22",
+      "originalName": "Object_22",
+      "displayName": "Object_22",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 2.1415,
+        "width": 0.4257,
+        "height": 0.44
+      }
+    },
+    {
+      "path": "0/0/0/15",
+      "sourcePath": "0/0/0/17",
+      "name": "Object_23",
+      "originalName": "Object_23",
+      "displayName": "Object_23",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 0.6553,
+        "width": 1.3951,
+        "height": 0.7851
+      }
+    },
+    {
+      "path": "0/0/0/16",
+      "sourcePath": "0/0/0/18",
+      "name": "Object_24",
+      "originalName": "Object_24",
+      "displayName": "Object_24",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.1322,
+        "width": 1.4846,
+        "height": 0.7062
+      }
+    },
+    {
+      "path": "0/0/0/17",
+      "sourcePath": "0/0/0/19",
+      "name": "Object_25",
+      "originalName": "Object_25",
+      "displayName": "Object_25",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 2.3959,
+        "width": 0.4173,
+        "height": 0.38
+      }
+    },
+    {
+      "path": "0/0/0/18",
+      "sourcePath": "0/0/0/20",
+      "name": "Object_26",
+      "originalName": "Object_26",
+      "displayName": "Object_26",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 2.1409,
+        "width": 0.4166,
+        "height": 0.4304
+      }
+    },
+    {
+      "path": "0/0/0/19",
+      "sourcePath": "0/0/0/21",
+      "name": "Object_27",
+      "originalName": "Object_27",
+      "displayName": "Object_27",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 2.1243,
+        "width": 0.4166,
+        "height": 0.4112
+      }
+    },
+    {
+      "path": "0/0/0/20",
+      "sourcePath": "0/0/0/22",
+      "name": "Object_28",
+      "originalName": "Object_28",
+      "displayName": "Object_28",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 2.1415,
+        "width": 0.4257,
+        "height": 0.44
+      }
+    },
+    {
+      "path": "0/0/0/21",
+      "sourcePath": "0/0/0/23",
+      "name": "Object_29",
+      "originalName": "Object_29",
+      "displayName": "Object_29",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 0.6553,
+        "width": 1.3951,
+        "height": 0.7851
+      }
+    },
+    {
+      "path": "0/0/0/22",
+      "sourcePath": "0/0/0/24",
+      "name": "Object_32",
+      "originalName": "Object_32",
+      "displayName": "Object_32",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 2.2847,
+        "width": 0.2019,
+        "height": 0.5138
+      }
+    },
+    {
+      "path": "0/0/0/23",
+      "sourcePath": "0/0/0/25",
+      "name": "Object_33",
+      "originalName": "Object_33",
+      "displayName": "Object_33",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 0.5726,
+        "width": 0.0834,
+        "height": 1.0097
+      }
+    },
+    {
+      "path": "0/0/0/24",
+      "sourcePath": "0/0/0/26",
+      "name": "Object_34",
+      "originalName": "Object_34",
+      "displayName": "Object_34",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.566,
+        "width": 0.7834,
+        "height": 1.566
+      }
+    },
+    {
+      "path": "0/0/0/25",
+      "sourcePath": "0/0/0/27",
+      "name": "Object_35",
+      "originalName": "Object_35",
+      "displayName": "Object_35",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.0565,
+        "width": 0.6192,
+        "height": 1.0837
+      }
+    },
+    {
+      "path": "0/0/0/26",
+      "sourcePath": "0/0/0/28",
+      "name": "Object_36",
+      "originalName": "Object_36",
+      "displayName": "Object_36",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.4069,
+        "width": 0.5168,
+        "height": 1.3716
+      }
+    },
+    {
+      "path": "0/0/0/27",
+      "sourcePath": "0/0/0/29",
+      "name": "Object_37",
+      "originalName": "Object_37",
+      "displayName": "Object_37",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.4069,
+        "width": 0.788,
+        "height": 1.3716
+      }
+    },
+    {
+      "path": "0/0/0/28",
+      "sourcePath": "0/0/0/30",
+      "name": "Object_38",
+      "originalName": "Object_38",
+      "displayName": "Object_38",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.4069,
+        "width": 0.5168,
+        "height": 1.3716
+      }
+    },
+    {
+      "path": "0/0/0/29",
+      "sourcePath": "0/0/0/31",
+      "name": "Object_39",
+      "originalName": "Object_39",
+      "displayName": "Object_39",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.4069,
+        "width": 0.788,
+        "height": 1.3716
+      }
+    },
+    {
+      "path": "0/0/0/30",
+      "sourcePath": "0/0/0/32",
+      "name": "Object_40",
+      "originalName": "Object_40",
+      "displayName": "Object_40",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.4069,
+        "width": 0.5168,
+        "height": 1.3716
+      }
+    },
+    {
+      "path": "0/0/0/31",
+      "sourcePath": "0/0/0/33",
+      "name": "Object_41",
+      "originalName": "Object_41",
+      "displayName": "Object_41",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.4069,
+        "width": 0.788,
+        "height": 1.3716
+      }
+    },
+    {
+      "path": "0/0/0/32",
+      "sourcePath": "0/0/0/34",
+      "name": "Object_42",
+      "originalName": "Object_42",
+      "displayName": "Object_42",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.4069,
+        "width": 0.5168,
+        "height": 1.3716
+      }
+    },
+    {
+      "path": "0/0/0/33",
+      "sourcePath": "0/0/0/35",
+      "name": "Object_43",
+      "originalName": "Object_43",
+      "displayName": "Object_43",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.4069,
+        "width": 0.788,
+        "height": 1.3716
+      }
+    },
+    {
+      "path": "0/0/0/34",
+      "sourcePath": "0/0/0/36",
+      "name": "Object_44",
+      "originalName": "Object_44",
+      "displayName": "Object_44",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.566,
+        "width": 0.7834,
+        "height": 1.566
+      }
+    },
+    {
+      "path": "0/0/0/35",
+      "sourcePath": "0/0/0/37",
+      "name": "Object_45",
+      "originalName": "Object_45",
+      "displayName": "Object_45",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.0565,
+        "width": 0.6192,
+        "height": 1.0837
+      }
+    },
+    {
+      "path": "0/0/0/36",
+      "sourcePath": "0/0/0/38",
+      "name": "Object_46",
+      "originalName": "Object_46",
+      "displayName": "Object_46",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.4069,
+        "width": 0.5168,
+        "height": 1.3716
+      }
+    },
+    {
+      "path": "0/0/0/37",
+      "sourcePath": "0/0/0/39",
+      "name": "Object_47",
+      "originalName": "Object_47",
+      "displayName": "Object_47",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.4069,
+        "width": 0.788,
+        "height": 1.3716
+      }
+    },
+    {
+      "path": "0/0/0/38",
+      "sourcePath": "0/0/0/40",
+      "name": "Object_48",
+      "originalName": "Object_48",
+      "displayName": "Object_48",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.4069,
+        "width": 0.5168,
+        "height": 1.3716
+      }
+    },
+    {
+      "path": "0/0/0/39",
+      "sourcePath": "0/0/0/41",
+      "name": "Object_49",
+      "originalName": "Object_49",
+      "displayName": "Object_49",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.4069,
+        "width": 0.788,
+        "height": 1.3716
+      }
+    },
+    {
+      "path": "0/0/0/40",
+      "sourcePath": "0/0/0/42",
+      "name": "Object_50",
+      "originalName": "Object_50",
+      "displayName": "Object_50",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.4069,
+        "width": 0.5168,
+        "height": 1.3716
+      }
+    },
+    {
+      "path": "0/0/0/41",
+      "sourcePath": "0/0/0/43",
+      "name": "Object_51",
+      "originalName": "Object_51",
+      "displayName": "Object_51",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.4069,
+        "width": 0.788,
+        "height": 1.3716
+      }
+    },
+    {
+      "path": "0/0/0/42",
+      "sourcePath": "0/0/0/44",
+      "name": "Object_52",
+      "originalName": "Object_52",
+      "displayName": "Object_52",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.4069,
+        "width": 0.5168,
+        "height": 1.3716
+      }
+    },
+    {
+      "path": "0/0/0/43",
+      "sourcePath": "0/0/0/45",
+      "name": "Object_53",
+      "originalName": "Object_53",
+      "displayName": "Object_53",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 1.4069,
+        "width": 0.788,
+        "height": 1.3716
+      }
+    },
+    {
+      "path": "0/0/0/44",
+      "sourcePath": "0/0/0/46",
+      "name": "Object_11",
+      "originalName": "Object_11",
+      "displayName": "Object_11",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 0.2918,
+        "width": 0.1736,
+        "height": 0.4749
+      }
+    },
+    {
+      "path": "0/0/0/45",
+      "sourcePath": "0/0/0/47",
+      "name": "Object_12",
+      "originalName": "Object_12",
+      "displayName": "Object_12",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 0.2915,
+        "width": 0.1736,
+        "height": 0.4749
+      }
+    },
+    {
+      "path": "0/0/0/46",
+      "sourcePath": "0/0/0/48",
+      "name": "Object_13",
+      "originalName": "Object_13",
+      "displayName": "Object_13",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 0.2919,
+        "width": 0.1736,
+        "height": 0.4749
+      }
+    },
+    {
+      "path": "0/0/0/47",
+      "sourcePath": "0/0/0/49",
+      "name": "Object_17",
+      "originalName": "Object_17",
+      "displayName": "Object_17",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 2.4391,
+        "width": 0.6845,
+        "height": 0.6832
+      }
+    },
+    {
+      "path": "0/0/0/48",
+      "sourcePath": "0/0/0/50",
+      "name": "Object_30",
+      "originalName": "Object_30",
+      "displayName": "Object_30",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 9.9496,
+        "width": 1.2246,
+        "height": 2.0108
+      }
+    },
+    {
+      "path": "0/0/0/49",
+      "sourcePath": "0/0/0/51",
+      "name": "Object_31",
+      "originalName": "Object_31",
+      "displayName": "Object_31",
+      "type": "Mesh",
+      "role": "hull",
+      "roleLabel": "Wanne / Rest",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 9.9496,
+        "width": 1.2246,
+        "height": 2.0108
+      }
+    },
+    {
+      "path": "0/0/0/50",
+      "sourcePath": null,
+      "name": "gunPivot",
+      "originalName": "gunPivot",
+      "displayName": "Kanone",
+      "type": "Group",
+      "role": "gun",
+      "roleLabel": "Kanone",
+      "visible": true,
+      "matrixRoot": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2.220446049250313e-16,
+        -1,
+        0,
+        0,
+        1,
+        2.220446049250313e-16,
+        0,
+        -2.485458542554442,
+        41.958967468655295,
+        3.82905885175406,
+        1
+      ]
+    },
+    {
+      "path": "0/0/0/50/0",
+      "sourcePath": "0/0/0/9",
+      "name": "Object_14",
+      "originalName": "Object_14",
+      "displayName": "Object_14",
+      "type": "Mesh",
+      "role": "gun",
+      "roleLabel": "Kanone",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.27686366625073444,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 2.0504,
+        "width": 1.7648,
+        "height": 1.2706
+      }
+    },
+    {
+      "path": "0/0/0/50/1",
+      "sourcePath": "0/0/0/10",
+      "name": "Object_15",
+      "originalName": "Object_15",
+      "displayName": "Object_15",
+      "type": "Mesh",
+      "role": "gun",
+      "roleLabel": "Kanone",
+      "visible": true,
+      "matrixRoot": [
+        1.939077816579514e-17,
+        0,
+        0.08732830132189895,
+        0,
+        0.08732830132189895,
+        1.939077816579514e-17,
+        -1.9390778165795138e-17,
+        0,
+        -1.939077816579514e-17,
+        0.08732830132189895,
+        3.0814879110195774e-33,
+        0,
+        -1.9968170515670955,
+        38.46696589593733,
+        0.276863666250734,
+        1
+      ],
+      "dimensionsMeters": {
+        "length": 0.9853,
+        "width": 1.2176,
+        "height": 1.4347
+      }
+    }
+  ],
+  "notes": "Mesh-Namen, ursprüngliche Namen, Rollen, Abmessungen in Metern, Sichtbarkeit und root-relative Matrizen. Turm- und Kanonengruppen verwenden turretPivot und gunPivot."
+}
